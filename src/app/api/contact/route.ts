@@ -15,7 +15,7 @@ export async function POST(req: Request) {
       from: "Portfolio <onboarding@resend.dev>",
       to: [process.env.TO_EMAIL!],
       subject: `New message from ${name}`,
-      reply_to: email,
+      replyTo: email, // ✅ FIXED (reply_to -> replyTo)
       html: `
         <div>
           <p><b>Name:</b> ${name}</p>
