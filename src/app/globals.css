@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --foreground: #eaf0ff;
+}
+
+body {
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* --- Blue Dark Glass Buttons --- */
+.btn-glass {
+  border-radius: 1.25rem;
+  padding: 0.75rem 1.25rem;
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.92);
+  background: rgba(59, 130, 246, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  transition: transform 150ms ease, background 150ms ease, border 150ms ease;
+}
+
+.btn-glass:hover {
+  background: rgba(59, 130, 246, 0.22);
+  border-color: rgba(147, 197, 253, 0.35);
+  transform: translateY(-1px);
+}
+
+.btn-glass:active {
+  transform: translateY(0px);
+}
+
+/* primary (blue) */
+.btn-primary {
+  border-radius: 1.25rem;
+  padding: 0.75rem 1.25rem;
+  font-weight: 700;
+  font-size: 0.875rem;
+  color: white;
+  background: rgba(59, 130, 246, 0.85);
+  border: 1px solid rgba(147, 197, 253, 0.3);
+  box-shadow: 0 10px 30px rgba(59, 130, 246, 0.18);
+  transition: transform 150ms ease, background 150ms ease, box-shadow 150ms ease;
+}
+
+.btn-primary:hover {
+  background: rgba(59, 130, 246, 1);
+  box-shadow: 0 14px 34px rgba(59, 130, 246, 0.22);
+  transform: translateY(-1px);
+}
+
+.btn-primary:active {
+  transform: translateY(0px);
+}
